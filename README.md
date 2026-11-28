@@ -40,7 +40,7 @@ Streaming, attachments, conversation memory, tool approval, queueing, files, ima
 ## Installation
 
 ```bash
-composer require upturnstudio/module-ai
+composer require upturnstudio/magento-ai
 php bin/magento module:enable UpturnStudio_Ai
 php bin/magento setup:upgrade
 ```
